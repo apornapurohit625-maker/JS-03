@@ -1,0 +1,72 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: sans-serif;
+  background: hsl(0, 35%, 74%);
+}
+
+:root{
+  --menu-bg: white;
+  --menu-hover: #ffe0b3;
+}
+
+.navbar{
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: relative;
+  z-index: 10;
+}
+#menuBtn{
+  font-size: 26px;
+  cursor: pointer;
+}
+.logo{
+  font-size: 26px;
+}
+.logo span{
+  color: #00a2ff;
+}
+.fa-basket-shopping{
+  font-size: 24px;
+}
+
+.menu{
+  width: 220px;
+  background: var(--menu-bg);
+  position: absolute;
+  top: 60px;
+  left: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translatex(-100%);
+  transition: 0.5s;
+}
+
+.menu a{
+  display: block;
+  padding: 12px 15px;
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.menu a:hover{
+  background: var(--menu-hover);
+}
+
+.menu.open{
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
